@@ -50,7 +50,8 @@ Requires MATLAB with **Navigation Toolbox**.
 Run `generate_airliner_profiles.m` or `generate_profiles.m`. Results are saved as `.mat` files.
 
 ## Example output
-![Ottawa to Toronto trajectory](images/yow_yyz.png)
+<img width="1316" height="904" alt="hackhorizonmatlab2" src="https://github.com/user-attachments/assets/ef282b33-bf99-4988-af0e-d47e792a841d" />
+
 
 ## Scope
 This repo covers truth trajectories only. Sensor noise, the ESKF estimator and the
